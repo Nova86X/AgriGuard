@@ -170,8 +170,6 @@ AgriGuard was developed as a university Cloud Computing project to demonstrate h
 
 ## Contributors
 
-Developed as a university group project.
-
 Mg Hein Htat Aung (Nova86X), Ma May Phyu Sin Thant (MayPhyu1019), Mg Swan Htet (swan1910163)
 
 ---
